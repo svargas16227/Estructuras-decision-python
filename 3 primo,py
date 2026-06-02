@@ -1,0 +1,6 @@
+n = int(input("Ingrese un número entre 0 y 20: "))
+
+if n == 2 or n == 3 or n == 5 or n == 7 or n == 11 or n == 13 or n == 17 or n == 19:
+    print("f es un número primo")
+else:
+    print("f NO es un número primo")
